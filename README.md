@@ -9,7 +9,7 @@ I’ve built:
 
 I’m currently seeking Software Engineering intern and new-grad roles in high-impact engineering teams.
 
-📄 Resume: https://raw.githubusercontent.com/lennonrozo/resume/main/resume.pdf
+📄 Resume: https://lennonrozo.github.io/resume/LennonRozo_Resume.pdf
 🔗 LinkedIn: https://www.linkedin.com/in/llr5/
 
 
